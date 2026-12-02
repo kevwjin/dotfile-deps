@@ -32,6 +32,7 @@
             inetutils
             age
             git
+            delta                       # for lazygit diff rendering
             gh
             chezmoi
             tree
