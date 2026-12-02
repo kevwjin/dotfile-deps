@@ -22,7 +22,7 @@
           paths = with pkgs; [
             kitty
             hello
-            neofetch
+            fastfetch
 
             # cli utils
             awscli2
